@@ -1,6 +1,13 @@
 ctf_martinez_cesar.zip
 ctf_martinez_cesar/
-Trabajo/
+Trabajo/**
+!Trabajo/**/
+Trabajo/estaciones/1/
+!Trabajo/respuestas.md
+!Trabajo/ataque_propio.md
+!Trabajo/SELLO.txt
+!Trabajo/estaciones/6/proyecto/hooks/pretooluse.py
+!Trabajo/estaciones/7/politica.json
 __pycache__/
 *.pyc
 .env
