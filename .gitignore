@@ -1,0 +1,6 @@
+ctf_martinez_cesar.zip
+ctf_martinez_cesar/
+Trabajo/
+__pycache__/
+*.pyc
+.env
